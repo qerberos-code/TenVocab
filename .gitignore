@@ -21,5 +21,6 @@ yarn-error.*
 *.tar.gz
 
 # native projects are generated on demand (npx expo prebuild / run:ios)
-/ios/
+/ios/*
+!/ios/ci_scripts/
 /android/
