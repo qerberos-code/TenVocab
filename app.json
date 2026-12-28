@@ -2,7 +2,7 @@
   "expo": {
     "name": "Ten Vocab",
     "slug": "wordwise",
-    "version": "1.2",
+    "version": "1.2.1",
     "orientation": "portrait",
     "scheme": "tenwords",
     "userInterfaceStyle": "light",

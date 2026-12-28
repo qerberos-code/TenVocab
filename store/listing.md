@@ -3,6 +3,9 @@
 ## Name (30)            Ten Vocab
 ## Subtitle (30)        Daily practice, in context
 
+## What's New in This Version: 1.2.1 (4000)
+Streaks now start at zero, count by your local day, and reset after a missed day. Resetting your progress now asks you first. Small wording fixes.
+
 ## What's New in This Version — 1.2 (4000)
 Scan words into flashcards. Point the camera at a word in a book or worksheet, zoom in, and Ten Vocab reads it and shows its meaning; tap Add and move to the next one. Or pick a photo of a whole list from your library. Every word becomes a flashcard with its meaning, similar words, and an example sentence, drawn from a dictionary of nearly 3,000 SAT and ACT words plus a general English dictionary of more than 75,000 words, all built into the app.
 
@@ -46,8 +49,8 @@ All vocabulary, practice questions, and explanations are original. Ten Vocab doe
 vocabulary,words,flashcards,test prep,study,english,learn,scan,exam,definitions,offline,dictionary
 
 ## URLs
-Support URL:         https://github.com/qerberos-code/TenVocab
-Marketing URL:       https://wordwise.expo.app
+Support URL:         https://www.qerberos.com/support
+Marketing URL:       (blank)
 Privacy Policy URL:  https://wordwise.expo.app/privacy
 
 ## Copyright (200)     2026 Angus Chen
